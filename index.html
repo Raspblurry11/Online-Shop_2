@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0>
+  <title>ระบบจัดการร้านค้าออนไลน์</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ร้านค้าออนไลน์</h1>
+	<nav>
+	  <button onclick="showSection('products')">สินค้า</button>
+	  <button onclick="showSection('cart')">ตะกร้าสินค้า</button>
+	  <button onclick="showSection('orders')">คำสั่งซื้อ</button>
+	</nav>
+  </header>
+  
+  
+  <main>
+  <!--สินค้า-->
+  <section id="peoducts" class="active">
+    <h2>สินค้า</h2>
+	<div id="product-list"></div>
+  </section>
+  
+  <!--ตะกร้า-->
+  <section id="cart">
+    <h2>ตะกร้าสินค้า</h2>
+	<u1 id="cart-list"></u1>
+	<p>รวมทั้งหมด<span is="cart-total"></span>บาท</p>
+	<button onclick="checkout()">คำสั่งซื้อ</button>
+  </section>
+  <!--คำสั่งซื้อ-->
+  <section>
+    <h2>คำสั่งซื้อ</h2>
+	<u1 id="order-List"></u1>
+  </section>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>
